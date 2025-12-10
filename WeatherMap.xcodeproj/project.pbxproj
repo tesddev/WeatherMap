@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		6326ADCA2EE9B83100FB944C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6326AD832EE9AE2D00FB944C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6326AD8A2EE9AE2D00FB944C;
+			remoteInfo = WeatherMap;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		6326AD8B2EE9AE2D00FB944C /* WeatherMap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherMap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6326ADC62EE9B83100FB944C /* WeatherMapTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherMapTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -29,10 +40,22 @@
 			path = WeatherMap;
 			sourceTree = "<group>";
 		};
+		6326ADC72EE9B83100FB944C /* WeatherMapTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WeatherMapTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		6326AD882EE9AE2D00FB944C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6326ADC32EE9B83100FB944C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -46,6 +69,7 @@
 			isa = PBXGroup;
 			children = (
 				6326AD8D2EE9AE2D00FB944C /* WeatherMap */,
+				6326ADC72EE9B83100FB944C /* WeatherMapTests */,
 				6326AD8C2EE9AE2D00FB944C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,6 +78,7 @@
 			isa = PBXGroup;
 			children = (
 				6326AD8B2EE9AE2D00FB944C /* WeatherMap.app */,
+				6326ADC62EE9B83100FB944C /* WeatherMapTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -83,6 +108,29 @@
 			productReference = 6326AD8B2EE9AE2D00FB944C /* WeatherMap.app */;
 			productType = "com.apple.product-type.application";
 		};
+		6326ADC52EE9B83100FB944C /* WeatherMapTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6326ADCC2EE9B83100FB944C /* Build configuration list for PBXNativeTarget "WeatherMapTests" */;
+			buildPhases = (
+				6326ADC22EE9B83100FB944C /* Sources */,
+				6326ADC32EE9B83100FB944C /* Frameworks */,
+				6326ADC42EE9B83100FB944C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6326ADCB2EE9B83100FB944C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6326ADC72EE9B83100FB944C /* WeatherMapTests */,
+			);
+			name = WeatherMapTests;
+			packageProductDependencies = (
+			);
+			productName = WeatherMapTests;
+			productReference = 6326ADC62EE9B83100FB944C /* WeatherMapTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -95,6 +143,10 @@
 				TargetAttributes = {
 					6326AD8A2EE9AE2D00FB944C = {
 						CreatedOnToolsVersion = 16.3;
+					};
+					6326ADC52EE9B83100FB944C = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 6326AD8A2EE9AE2D00FB944C;
 					};
 				};
 			};
@@ -113,12 +165,20 @@
 			projectRoot = "";
 			targets = (
 				6326AD8A2EE9AE2D00FB944C /* WeatherMap */,
+				6326ADC52EE9B83100FB944C /* WeatherMapTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		6326AD892EE9AE2D00FB944C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6326ADC42EE9B83100FB944C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -135,7 +195,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		6326ADC22EE9B83100FB944C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6326ADCB2EE9B83100FB944C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6326AD8A2EE9AE2D00FB944C /* WeatherMap */;
+			targetProxy = 6326ADCA2EE9B83100FB944C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		6326AD9F2EE9AE2F00FB944C /* Debug */ = {
@@ -311,6 +386,40 @@
 			};
 			name = Release;
 		};
+		6326ADCD2EE9B83100FB944C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tesleemamuda.WeatherMapTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherMap.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherMap";
+			};
+			name = Debug;
+		};
+		6326ADCE2EE9B83100FB944C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tesleemamuda.WeatherMapTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherMap.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherMap";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -328,6 +437,15 @@
 			buildConfigurations = (
 				6326AD9F2EE9AE2F00FB944C /* Debug */,
 				6326ADA02EE9AE2F00FB944C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6326ADCC2EE9B83100FB944C /* Build configuration list for PBXNativeTarget "WeatherMapTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6326ADCD2EE9B83100FB944C /* Debug */,
+				6326ADCE2EE9B83100FB944C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
