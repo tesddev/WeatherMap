@@ -6,3 +6,7 @@
 //
 
 import Foundation
+
+struct APIKeys {
+    static let openWeatherMapAPIKey = "Your_API_Key"
+}
