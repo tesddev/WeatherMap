@@ -7,9 +7,6 @@
 
 import UIKit
 
-// HomeViewController.swift
-import UIKit
-
 final class HomeViewController: UIViewController {
     
     @IBOutlet weak var cityTextField: UITextField!
@@ -18,7 +15,7 @@ final class HomeViewController: UIViewController {
     
     // Dependency injection (can be injected from SceneDelegate or AppDelegate)
     private lazy var viewModel: HomeViewModel = {
-        let weatherService = OpenWeatherService(apiKey: "<YOUR_API_KEY>")
+        let weatherService = OpenWeatherService(apiKey: APIKeys.openWeatherMapAPIKey)
         let favoriteStore = UserDefaultsFavoriteCityStore()
         return HomeViewModel(weatherService: weatherService,
                              favoriteStore: favoriteStore)
@@ -26,7 +23,8 @@ final class HomeViewController: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        
+        activityIndicator.hidesWhenStopped = true
+        activityIndicator.stopAnimating()
         setupBindings()
         viewModel.loadFavoriteCity()
     }
@@ -34,6 +32,7 @@ final class HomeViewController: UIViewController {
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
         navigationController?.setNavigationBarHidden(false, animated: false)
+        self.activityIndicator.isHidden = true
     }
     
     private func setupBindings() {
