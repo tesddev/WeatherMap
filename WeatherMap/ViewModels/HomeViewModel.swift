@@ -56,7 +56,6 @@ final class HomeViewModel {
 
                 switch result {
                 case .success(let response):
-                    print("See response gotten \(response)")
                     let desc = response.weather.first?.description ?? "No description"
                     let temp = response.main.temp
                     let viewData = WeatherViewData(
