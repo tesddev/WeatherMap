@@ -61,8 +61,8 @@
                                     <action selector="getWeatherTapped:" destination="a8g-gY-52q" eventType="touchUpInside" id="TOp-VF-YfS"/>
                                 </connections>
                             </button>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Weather Summary" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mem-8T-dqv">
-                                <rect key="frame" x="16" y="202" width="141" height="21"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mem-8T-dqv">
+                                <rect key="frame" x="16" y="202" width="240" height="30"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <nil key="textColor"/>
@@ -78,8 +78,12 @@
                                     <action selector="saveFavoriteTapped:" destination="a8g-gY-52q" eventType="touchUpInside" id="xGB-9q-j7l"/>
                                 </connections>
                             </button>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="UZP-WY-IP7">
+                                <rect key="frame" x="186" y="283" width="20" height="20"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </activityIndicatorView>
                             <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4oZ-Sb-xkn">
-                                <rect key="frame" x="264" y="193" width="108" height="39"/>
+                                <rect key="frame" x="263" y="198" width="108" height="39"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="See details"/>
@@ -93,6 +97,7 @@
                     </view>
                     <navigationItem key="navigationItem" id="VKW-5y-2YH"/>
                     <connections>
+                        <outlet property="activityIndicator" destination="UZP-WY-IP7" id="KAb-Tg-vIE"/>
                         <outlet property="cityTextField" destination="TrY-So-zcJ" id="Pyz-Zs-JHw"/>
                         <outlet property="weatherSummaryLabel" destination="Mem-8T-dqv" id="bzt-Qp-Ea8"/>
                         <segue destination="gfp-xe-pej" kind="show" identifier="showDetail" id="XyY-Sx-6xC"/>
@@ -110,36 +115,38 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="City Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0YG-sj-RaT">
-                                <rect key="frame" x="16" y="71" width="80" height="21"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Description" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" showsExpansionTextWhenTruncated="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0Sw-99-Nqz">
+                                <rect key="frame" x="16" y="197" width="361" height="20.333333333333343"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Temperature" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JZT-Ql-IzP">
-                                <rect key="frame" x="280" y="71" width="97" height="21"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <nil key="textColor"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Description" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0Sw-99-Nqz">
-                                <rect key="frame" x="16" y="136" width="88" height="21"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Details" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0YG-sj-RaT">
+                                <rect key="frame" x="16" y="79" width="361" height="23"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="19"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="jlL-yF-WtR"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="jlL-yF-WtR" firstAttribute="trailing" secondItem="0Sw-99-Nqz" secondAttribute="trailing" constant="16" id="0yT-IY-57f"/>
+                            <constraint firstItem="0YG-sj-RaT" firstAttribute="top" secondItem="jlL-yF-WtR" secondAttribute="top" constant="20" id="4Ha-Jp-8WR"/>
+                            <constraint firstItem="0YG-sj-RaT" firstAttribute="leading" secondItem="jlL-yF-WtR" secondAttribute="leading" constant="16" id="G3n-1F-JcK"/>
+                            <constraint firstItem="0YG-sj-RaT" firstAttribute="centerX" secondItem="wtE-Lk-Dai" secondAttribute="centerX" id="KAB-CJ-LQy"/>
+                            <constraint firstItem="0Sw-99-Nqz" firstAttribute="leading" secondItem="jlL-yF-WtR" secondAttribute="leading" constant="16" id="QyS-5u-W9s"/>
+                            <constraint firstItem="0Sw-99-Nqz" firstAttribute="top" secondItem="0YG-sj-RaT" secondAttribute="bottom" constant="95" id="yes-Kl-h2K"/>
+                        </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="Ydo-cP-Pwe"/>
+                    <connections>
+                        <outlet property="descriptionLabel" destination="0Sw-99-Nqz" id="Mfh-Xl-McP"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Evl-dn-H6L" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1729" y="10"/>
+            <point key="canvasLocation" x="1727.4809160305342" y="9.8591549295774659"/>
         </scene>
     </scenes>
     <resources>
